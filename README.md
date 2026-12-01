@@ -2,7 +2,7 @@
 
 Software Engineering Technology (AI) student at Centennial College in Toronto, graduating December 2027. I build machine learning models, LLM and RAG systems, and full stack web apps.
 
-**Currently:** Associate, Software Engineer at Pearson Canada (second work term), working on error log monitoring, user behavior and page performance tracking, and accessibility compliance analysis.
+**Currently:** Associate, Software Engineer at Pearson Canada (second work term), building a search feature and testing accessibility against WCAG 2.2 AA for a K12 teacher resource website, and helping develop a translation agent that turns French Word and PDF files into English.
 
 **Looking for:** a summer 2027 internship in software engineering, AI/ML, or data science (my final work term).
 
