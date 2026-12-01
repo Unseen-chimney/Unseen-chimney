@@ -55,7 +55,7 @@ Software Engineering Technology (AI) student at Centennial College in Toronto, g
 - **[MathWiz](https://github.com/Unseen-chimney/MathWiz)**: multi agent math tutor that routes questions to specialist LLM agents and grounds answers in textbooks with RAG (Python, FastAPI, ChromaDB, Streamlit)
 - **[Toronto Collision Fatality Prediction](https://github.com/Sanyabansal115/public-safety-model-training)**: team ML project that tunes five classifiers on about 18,900 Toronto KSI records, with SMOTE and a crash level split to prevent leakage (scikit-learn)
 - **[Rezolved](https://github.com/Zuck7/Rezolved)** ([live](https://rezolved.onrender.com)): team help desk ticketing app with role based access and a ticket status workflow, where I built the ticket interface (React, Express, MongoDB)
-- **[Portfolio](https://personal-portfolio-rn82.onrender.com)** ([frontend](https://github.com/Unseen-chimney/Personal-Portfolio), [API](https://github.com/Unseen-chimney/Portfolio-Backend)): React and Tailwind site with a JWT secured Express and MongoDB API, both hosted on Render
+- **[Portfolio](https://personal-portfolio-rn82.onrender.com)** ([frontend](https://github.com/Unseen-chimney/Personal-Portfolio), [API](https://github.com/Unseen-chimney/Portfolio-Backend)): React and Tailwind site hosted on Render, plus a separate JWT secured Express and MongoDB REST API
 
 ## Contact
 
